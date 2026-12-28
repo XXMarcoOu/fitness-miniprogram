@@ -1,0 +1,50 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+project.private.config.json
+
+# Private material and local output
+/private/
+/data/raw/
+/data/private/
+/data/local/
+/reports/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-*
+*.sqlite3-*
+*.db-*
+*.mp4
+*.mov
+*.mkv
+*.log
+
+# Dependencies, builds and tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+miniprogram_npm/
+dist/
+build/
+coverage/
+.coverage
+*.tsbuildinfo
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
